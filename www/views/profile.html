@@ -1,0 +1,77 @@
+<ion-side-menus> 
+  <ion-side-menu side="left" ng-include src="'views/menu.html'"></ion-side-menu> 
+
+  <ion-side-menu-content ng-controller="cProfile as me" ng-init="me.init()"> 
+
+   	<div class="bar bar-clear">
+	    <button  	class="button button-clear button-header icon ion-navicon" 
+	    			ng-click="me.toggleLeft()" > 
+	    </button> 
+	    <div class="h1 title h1-dark">Configuración de perfil</div>
+  	</div> 
+
+    <ion-content  >
+
+    	<div class="photoProfileDiv">
+
+    		<div class="photoProfileImage">
+    			<img src="img/countries/medellin.jpg" class="img-responsive" >
+
+
+    		</div> 
+    		
+		 
+    	</div>
+
+    	<div class="photoProfile">
+				<img src="img/s.png"  >
+				<span ui-sref="#">Sebastian<span>Ramirez</span></span>  
+			</div>    
+
+
+
+
+
+			<ion-tabs class="tabs-striped  tabs-positive tabs-icon-top "> 
+			  	<ion-tab 	title="Información" 
+		  					icon-on="ion-ios-information" 
+		  					icon-off="ion-ios-information-outline">
+
+			    	<div class="tabsProfile"  > 
+						<ul class="list"> 
+							<li class="item" >
+								<input type="text" placeholder="Nombres y Apellidos">
+							</li> 
+							<li class="item" >
+								<input type="password" placeholder="Contraseña">
+							</li>
+							<li class="item" >
+								<input type="email" placeholder="Correo electrónico">
+							</li>   
+						</ul> 
+			    	</div>
+
+		  		</ion-tab>
+
+			  	<ion-tab 	title="Pagos" 
+		  					icon-on="ion-social-usd" 
+		  					icon-off="ion-social-usd-outline"> 
+			    	<div class="tabsProfile">
+			    		TDC
+			    	</div>
+			  	</ion-tab> 
+			</ion-tabs>
+		
+
+
+
+
+
+
+
+
+
+
+    </ion-content> 
+  </ion-side-menu-content>
+</ion-side-menus>

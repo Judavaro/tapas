@@ -1,0 +1,112 @@
+<ion-side-menus >  
+  <ion-side-menu side="left" ng-include src="'views/menu.html'">
+  </ion-side-menu>  
+  <ion-side-menu-content ng-controller="cProductListRequest as me" ng-init="me.init()"> 
+    <div class="bar bar-header bar-dark">
+      <button class="button button-icon icon ion-navicon" ng-click="me.toggleLeft()"></button>
+      <div class="h1 title">Tapas</div>
+      <button class="button button-icon icon ion-navicon" ng-click="me.toggleRight()"></button>
+    </div>      
+    <ion-content class="background content has-header" > 
+      <div class="list card" ng-repeat="p in me.products"> 
+        <img class="full-image" ng-src="img/{{p.get('image')}}">
+        <div class="bar bar-header bar-light">
+          <button 
+            class="button button-icon icon ion-ios-information-outline"
+            ng-click="me.informationProduct(p)">
+          </button>
+        </div>
+        <div class="row">
+          <div class="col" style="margin-top:15px;"> 
+            <span class="button button-icon icon ion-ios-heart-outline assertive popularidad" ng-click="me.IncreasePopularity(p)">
+              {{p.get('popularity')}}
+            </span> 
+          </div>
+          <div class="col" >
+
+            <div class="row">
+              <div class="col">
+                <button class=" button button-icon icon ion-ios-minus-outline assertive" 
+                        ng-click="me.decreaseAmount(p)">
+                  <!-- <label class="Cantidad">{{p.quantity}}</label>--> 
+                </button>
+              </div>
+              <div class="col" style="margin-top:15px;">
+                <span class="cantidad">{{p.get('quantity')}}</span>
+              </div>
+              <div class="col">
+                <button class=" button button-icon   icon ion-ios-plus-outline  assertive"
+                    ng-click="me.increaseAmount(p)">
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>  
+      </div>  
+      <ion-infinite-scroll 
+        spinner="ripple" 
+        on-infinite="me.getProductRange5()"
+        distance="10%">
+      </ion-infinite-scroll>
+    </ion-content>  
+    <div  class="bar bar-footer bar-energized" 
+          ng-show="me.totalAmountRequestBar"
+          ng-click="me.viewDetailRequest()">
+
+      <div class="title">Mi Pedido </div>
+      <button class="button button-clear">
+        {{me.totalAmountRequest}} 
+        <i class="icon ion-ios-cart"></i>
+      </button>
+    </div> 
+  </ion-side-menu-content> 
+  <ion-side-menu side="right">
+    <ion-pane ng-controller="cMenuRight as me" ng-init="me.init()">  
+      <div class="bar bar-header bar-dark" style="background-color:#282828;">
+        <div class="h1 title">Categorías</div>
+      </div>   
+      <ion-content class="background-color-menu content has-header" >
+
+        <div>
+          <div class="row">
+            <div class="col col-category">
+              Aguardiente
+            </div>
+            <div class="col  col-category">
+              Cerveza
+            </div>
+          </div>
+          <div class="row">
+            <div class="col col-category">
+              Wisky
+            </div>
+            <div class="col col-category">
+              Brandy
+            </div>
+          </div>
+          <div class="row">
+            <div class="col col-category">
+              Sex Shop
+            </div>
+            <div class="col col-category">
+              Otros
+            </div>
+          </div>
+          <div class="row"> 
+            <div class="col col-category" style="border: 1px solid #eb474e;">
+              Sin Categorias
+            </div>
+          </div>
+        </div>
+
+        
+
+       
+
+
+
+
+      </ion-content>
+    </ion-pane>
+  </ion-side-menu>
+</ion-side-menus>

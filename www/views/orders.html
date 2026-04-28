@@ -1,0 +1,36 @@
+ <ion-pane ng-controller="cOrders as me" ng-init="me.init()">
+
+          <div class="bar bar-header bar-dark">
+            <button 
+              class="button button-icon icon ion-android-arrow-back"
+              ui-sref="requests">
+            </button>
+            <div class="h1 title">Ordenes Del Pedido</div>  
+          </div> 
+
+          <ion-content class="background content has-header" >
+          <ion-refresher spinner="ripple"  
+          on-refresh="me.refreshOrders()"></ion-refresher>
+
+          <ion-list>
+            <div ng-repeat="o in me.orders">
+
+              <ion-item class="item item-stable" 
+              ng-click="me.detailOrder(o.idRequest, o.id)"> 
+         
+                <p><b>Orden: </b>{{o.id}}</p> 
+                <p><b>Estado: </b>{{o.state}}</p> 
+                <span class="badge badge-energized">
+                  {{o.createdAt | date:'d MMMM y'}}
+                </span>  
+                  
+              </ion-item> 
+
+             </div>
+          </ion-list>
+          </ion-content>
+
+            <div  class="bar bar-footer bar-energized">
+                <div class="title">45% Completado</div>
+            </div> 
+        </ion-pane>

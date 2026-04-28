@@ -1,0 +1,298 @@
+
+/* Estilo del titulo del proyecto */
+body{
+	font-family: 'Roboto', sans-serif;
+	background-color: #f6f6f6;
+}
+
+
+.title{
+	font-family: 'Kaushan Script', cursive;
+}
+
+/* Estilo de fondo para el proyecto */
+.background{ 
+ background-color: #f6f6f6;
+}
+
+/* Header transparente para la información del producto */
+.bar.bar-light {
+  background-color: rgba(255,255,255,0) !important; /* or transparent, or background:none */
+  border: 0;
+}
+
+.bar.bar-dark{
+	border-color:#282828;
+}
+
+/* Centra la popularidad y la cantidad del producto */
+.col{
+	text-align: center;
+}
+
+/* popularidad */
+.popularidad{
+	font-size: 22px;
+	color: #666;
+}
+
+.cantidad{
+	font-size: 22px;
+	color: #666; 
+}
+
+/*Estilo de las listas del detalle de las ordenes */
+
+.list .item.item-accordion {
+  line-height: 38px;
+  padding-top: 0;
+  padding-bottom: 0;
+  transition: 0.09s all linear;
+}
+.list .item.item-accordion.ng-hide {
+  line-height: 0px;
+}
+.list .item.item-accordion.ng-hide-add,
+.list .item.item-accordion.ng-hide-remove {
+  display: block !important;
+}
+
+.direccion{
+	background-color: #444444;
+	color: #ffffff;
+	padding: 10px 15px 10px 15px;
+
+}
+
+.direccion span{
+	font-size: 20px;
+}
+
+img{
+	margin: 0;
+}
+
+
+.custom-icon{
+	font-size: 64px;
+  	color : #e2e2e2;
+}
+
+
+.itemdetalle{
+	padding:16px 5px 16px 5px;
+}
+
+
+
+.cantidades-positive{
+	background-color: #387ef5;
+	color: #ffffff;		margin-right: 16px;
+	padding: 3px 8px;
+	min-width: 10px;
+	border-radius: 10px;
+	vertical-align: baseline;
+	text-align: center;
+	white-space: nowrap;
+	font-weight: bold;
+	font-size: 14px;
+	line-height: 16px; 
+	margin-top: 10px;
+}
+
+.cantidades-assertive{
+	background-color: #ef473a;
+	color: #ffffff;		margin-right: 16px;
+	padding: 3px 8px;
+	min-width: 10px;
+	border-radius: 10px;
+	vertical-align: baseline;
+	text-align: center;
+	white-space: nowrap;
+	font-weight: bold;
+	font-size: 14px;
+	line-height: 16px; 
+	margin-top: 10px;
+}
+
+.cantidades-balanced{
+	background-color: #33cd5f;
+	color: #ffffff;		
+	padding: 3px 8px;margin-right: 16px;
+	min-width: 10px;
+	border-radius: 10px;
+	vertical-align: baseline;
+	text-align: center;
+	white-space: nowrap;
+	font-weight: bold;
+	font-size: 14px;
+	line-height: 16px; 
+	margin-top: 10px;
+}
+
+
+/* style menu */
+.background-color-menu{
+	background-color: #282828;
+}  
+
+.perfil span{
+    color: #ffffff;
+    position: absolute;
+    top: 61px;
+    font-size: 20px;
+    left: 126px;
+ 
+}
+.perfil span span {
+    color: #9d9d9d;
+    position: absolute;
+  top: 23px;
+    left: 1px;
+    font-size: 14px;
+
+}
+
+
+.item.activated{
+	background-color: #f6f6f6;
+	border-color: #f6f6f6;
+	color:#282828;
+}
+
+ 
+
+.item-icon-left .icon {
+    left: 22px;
+}
+
+.item-icon-left {
+    padding-left: 68px;
+}
+
+.item{
+	    background-color: #282828;
+    border-color: #232323;
+    margin:0;
+
+}
+
+.perfil{
+	width: 100%;	
+    padding: 35px 25px;
+}
+ 
+.perfil img{
+	border-radius: 50%;
+    width: 90px;
+    vertical-align: middle;
+}	
+
+.list {
+	color: #ffffff;
+	padding-top: 0px;
+}
+ 
+/* information product */
+.head-product img{
+	position:relative;
+	opacity: 0.5;
+}
+
+.head-product span{
+	position: absolute;  
+	top: -72px; 
+	top: 303px;
+    left: 29px;
+}
+
+.head-product h1{
+	color:#ffffff;
+}
+
+.item-image img:first-child, .item-image .list-img {
+    
+    opacity: 0.5;
+}
+
+/*menu category*/
+.col-category{
+    border: 2px solid #232323; 
+    border-radius: 4px;
+    color: #ffffff;
+    margin: 20px 5px 0px 5px;
+    padding: 15px;
+
+}
+
+.col-category:active{
+	color:#282828	;
+	background-color: #ffffff;
+}
+
+/* profile */
+ 
+.photoProfileImage{
+	background-color: #282828; 
+
+	line-height: 0px; 
+}
+
+.photoProfileImage img{ 
+	opacity: 0.3; 
+	width: 100%;
+	position: relative;
+
+}
+
+.photoProfile img{
+	position: absolute;
+    top: 94px;
+    border-radius: 50%;
+    width: 90px;
+    vertical-align: middle;
+    left: 33px;
+
+}
+
+.photoProfile span{
+	color: #ffffff;
+    position: absolute;
+    top: 123px;
+    font-size: 20px;
+    left: 135px;
+}
+
+.photoProfile span span{
+    color: #ffffff;
+    position: absolute;
+    top: 18px;
+    left: 0px;
+    font-size: 14px;
+}
+
+.tabsProfile{
+	color: #000000;
+    margin-top: 260px;  
+}
+
+.tabsProfile input{
+	    background-color: #dfdfdf;
+    width: 100%;
+    padding: 10px 0px 10px 30px;
+    color: #282828;
+    height: 44px;
+    font-size: 20px;
+
+}
+ 
+.tabsProfile .item{
+	background-color: #fff; 
+     border-color: #fff; 
+     color: #282828;
+     padding: 10px;
+}
+
+.tabs-striped.tabs-positive .tabs { 
+    position: relative;
+}

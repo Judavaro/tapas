@@ -1,0 +1,25 @@
+<ion-side-menus>
+  <ion-side-menu side="left" ng-include src="'views/menu.html'"></ion-side-menu>
+  <ion-side-menu-content ng-controller="cDetailRequest as me" ng-init="me.init()">
+    <div class="bar bar-header bar-dark">
+       <button class="button button-icon icon ion-navicon" ng-click="me.toggleLeft()"></button>
+      <div class="h1 title">Detalle Del Pedido</div>
+    </div> 
+    <ion-content  class="content has-header background" >
+      <ul class="list">
+          <li class="item" ng-repeat="p in me.detailProducts">
+            {{p.name}}
+            <span class="badge badge-balanced">{{p.quantity}}u</span>
+          </li>
+      </ul>
+    </ion-content> 
+    <div class="bar bar-footer">
+      <button class="button button-small button-assertive" ng-click="me.rejectRequest()">
+        Cancelar Pedido
+      </button>
+      <button class="button button-large button-balanced" ng-click="me.resolveRequest()">
+        Confirmar Pedido
+      </button>
+    </div>
+  </ion-side-menu-content>
+</ion-side-menus>

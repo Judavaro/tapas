@@ -1,0 +1,31 @@
+<ion-side-menus> 
+  <ion-side-menu side="left" ng-include src="'views/menu.html'">
+  </ion-side-menu> 
+  <ion-side-menu-content ng-controller="cRequest as me" ng-init="me.init()">
+    <div class="bar bar-header bar-dark">
+      <button 
+        class="button button-icon icon ion-navicon"
+        ng-click="me.toggleLeft()">
+      </button>
+      <div class="h1 title">Pedidos</div>
+    </div> 
+    <ion-content  class="content has-header">
+      <ion-refresher  spinner="ripple" 
+                      on-refresh="me.refreshDetailRequestById()">
+      </ion-refresher>  
+      <ion-list > 
+        <ion-item class="item item-stable"
+          ng-repeat="request in me.requests" 
+          ng-click="me.detailRequestById(request.id)">
+
+            <p><b>Pedido: </b>{{request.id}}</p> 
+            <p><b>Estado: </b>{{request.state}}</p> 
+            <span class="badge badge-energized">
+              {{request.createdAt | date:'d MMMM y'}}
+            </span>
+
+        </ion-item>
+      </ion-list> 
+    </ion-content> 
+  </ion-side-menu-content>
+</ion-side-menus>

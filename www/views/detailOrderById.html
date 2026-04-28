@@ -1,0 +1,66 @@
+<ion-side-menus> 
+  <ion-side-menu side="left" ng-include src="'views/menu.html'">
+  </ion-side-menu> 
+  <ion-side-menu-content ng-controller="cDetailOrderById as me" ng-init="me.init()">
+    <div class="bar bar-header bar-dark">
+      <button 
+        class="button button-icon icon ion-navicon"
+        ng-click="me.toggleLeft()">
+      </button>
+
+      <!-- 
+   <button 
+        class="button button-icon icon ion-android-arrow-back"
+        ui-sref="orders">
+      </button>
+    -->
+      <div class="h1 title">Detalle De La Orden</div>
+    </div> 
+    <ion-content  class="content has-header">
+      <div class="list" >  
+        <div ng-repeat="detail in me.detailOrder">           
+          
+
+
+
+
+          <ion-item class="item-icon">
+              <span>
+                <p>{{detail.name}}</p> 
+                <p><b>Cantidad: </b>{{detail.quantity}} unidades</p>  
+                <p><b>Precio: </b>COP $ {{detail.price}}</p> 
+              </span> 
+
+            
+
+          </ion-item>
+
+          <div class="range range-positive item item-dark">
+            <i class="icon ">0</i>
+            <input 
+                type="range" 
+                ng-model="rango"
+                name="detail.id"
+                min="0" 
+                max="{{detail.quantity}}"
+                value="0"
+                ng-change="me.resolveProduct(detail.idProduct)" />
+            <i class="icon">{{detail.quantity}}</i>
+          </div>
+
+
+        </div> 
+      </div> 
+    </ion-content> 
+	<div class="bar bar-footer">
+      <button class="button button-small button-assertive" 
+      ng-click="me.rejectOrder()">
+        Cancelar Orden
+      </button>
+      <button class="button button-large button-balanced" 
+      ng-click="me.resolveOrder()">
+        Aprobar Orden
+      </button>
+    </div>
+  </ion-side-menu-content>
+</ion-side-menus>
